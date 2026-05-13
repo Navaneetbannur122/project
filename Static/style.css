@@ -1,0 +1,27 @@
+.hero{
+
+background: linear-gradient(135deg,#1e3c72,#2a5298);
+
+padding:80px;
+
+}
+
+body{
+
+background:#f5f7fa;
+
+font-family:Arial;
+
+}
+
+.card{
+
+border-radius:15px;
+
+}
+
+footer{
+
+margin-top:60px;
+
+}
